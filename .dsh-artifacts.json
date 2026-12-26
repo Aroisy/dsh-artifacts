@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "artifacts": {
+    "accounting-audit-memory": {
+      "id": "accounting-audit-memory",
+      "title": "财会审计英语记忆",
+      "kind": "html",
+      "createdAt": "2026-12-26T05:46:44.687Z",
+      "updatedAt": "2026-12-26T05:46:44.687Z",
+      "rev": 1,
+      "files": [
+        "index.html"
+      ],
+      "description": "离线财会审计英语单词记忆工具：875 词新词库、三轮交叉学习、熟词标熟、1/2/4/7/15/30 天艾宾浩斯复习。"
+    }
+  },
+  "tombstones": []
+}
